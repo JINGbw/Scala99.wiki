@@ -10,7 +10,10 @@ scala99的问题分为List，Arithmetic，Logic，Binary Tree，Multiway Tree，
 
 # List
 1. 找出List的最后一个元素
-> P01 (*) Find the last element of a list.
+`P01 (*) Find the last element of a list.
+
 Example:
+
 scala> last(List(1, 1, 2, 3, 5, 8))
-res0: Int = 8
+
+res0: Int = 8`
